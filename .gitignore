@@ -26,3 +26,6 @@ dataset/raw/
 Thumbs.db
 .vscode/
 data
+
+*.joblib
+artifacts/
